@@ -89,7 +89,7 @@ export const barbersData: Barber[] = [
   //   ],
   //   quote: 'LOS DETALLES HACEN LA DIFERENCIA.',
   // },*/
-  {
+  /*{
     id: 4,
     nombre: 'Patricio Beltrán',
     apodo: 'Pato',
@@ -102,6 +102,23 @@ export const barbersData: Barber[] = [
     interests: ['Expresión personal', 'Looks únicos', 'Visión artística', 'Identidad de estilo'],
     signatureCuts: [
       { imagen: '/neobarberia_2026-01-28_09_23/barbers/pato.webp', label: 'HAIR_ART' },
+    ],
+    quote: 'CADA CORTE ES UNA DECLARACIÓN.',
+  },*/
+  {
+    id: 5,
+    nombre: 'Alejandro Gil',
+    apodo: 'Alejo',
+    especialidad: 'Creative Barber',
+    descripcion: 'Especialista en degradados limpios, cortes clásicos y estilos modernos. Mi trabajo es simple: atención al detalle, acabado premium y que salgas mirándote al espejo diciendo\n' +
+      '"quedó increíble".',
+    imagen: '/neobarberia_2026-01-28_09_23/barbers/WhatsApp-Image-2026-11-01-at-01.08.27.webp',
+    yearsExperience: 2,
+    role: 'CREATIVE BARBER',
+    interests: ['Expresión personal', 'Looks únicos', 'Visión artística', 'Identidad de estilo'],
+    signatureCuts: [
+      { imagen: '/neobarberia_2026-01-28_09_23/barbers/WhatsApp-Image-2026-11-01-at-01.08.27.webp', label: 'HAIR_ART' },
+      { imagen: '/neobarberia_2026-01-28_09_23/gallery/IMG_6675_oatii4.jpg', label: 'HAIR_ART' },
     ],
     quote: 'CADA CORTE ES UNA DECLARACIÓN.',
   },
