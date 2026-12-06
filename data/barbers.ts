@@ -122,4 +122,20 @@ export const barbersData: Barber[] = [
     ],
     quote: 'CADA CORTE ES UNA DECLARACIÓN.',
   },
+  {
+    id: 6,
+    nombre: 'Lucas Pinto',
+    apodo: 'Lucas',
+    especialidad: 'Creative Barber',
+    descripcion: 'Soy Lucas, barbero de NEO Barbería. Mi enfoque es ofrecer un servicio personalizado, cuidando cada detalle para lograr un corte que se adapte a tu estilo y personalidad. Busco combinar precisión, técnica y tendencias actuales para que disfrutes de una experiencia de barbería de primer nivel.',
+    imagen: '/neobarberia_2026-01-28_09_23/barbers/WhatsApp-Image-2026-12-05-at-12.52.21.webp',
+    yearsExperience: 2,
+    role: 'CREATIVE BARBER',
+    interests: ['Expresión personal', 'Looks únicos', 'Visión artística', 'Identidad de estilo'],
+    signatureCuts: [
+      { imagen: '/neobarberia_2026-01-28_09_23/barbers/WhatsApp-Image-2026-12-05-at-12.52.21.webp', label: 'HAIR_ART' },
+      { imagen: '/neobarberia_2026-01-28_09_23/gallery/IMG_6675_oatii4.jpg', label: 'HAIR_ART' },
+    ],
+    quote: 'CADA CORTE ES UNA DECLARACIÓN.',
+  },
 ];
