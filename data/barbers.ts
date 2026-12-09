@@ -138,4 +138,20 @@ export const barbersData: Barber[] = [
     ],
     quote: 'CADA CORTE ES UNA DECLARACIÓN.',
   },
+  {
+    id: 7,
+    nombre: 'Sebastián Oliva',
+    apodo: 'Seba',
+    especialidad: 'Creative Barber',
+    descripcion: 'Hola soy Sebastián, Barbero de Neo barbería, soy especialista en degradados y cortes clásicos colegiales. Mi trabajo es para los que buscan verse siempre impecables: un degradado limpio, bien desvanecido, con contornos definidos y un acabado prolijo que se mantiene. Cortes precisos, estilo clásico y atención cercana, pensados para el día a día, el colegio, la pega o cualquier ocasión donde hay que llegar presentable.',
+    imagen: '/neobarberia_2026-01-28_09_23/barbers/WhatsApp-Image-2026-12-09-at-12.31.55.webp',
+    yearsExperience: 2,
+    role: 'FADE BARBER',
+    interests: ['Expresión personal', 'Looks únicos', 'Fades Atrevidos', 'Identidad de estilo'],
+    signatureCuts: [
+      { imagen: '/neobarberia_2026-01-28_09_23/barbers/WhatsApp-Image-2026-12-09-at-12.31.55.webp', label: 'HAIR_ART' },
+      { imagen: '/neobarberia_2026-01-28_09_23/gallery/IMG_6675_oatii4.jpg', label: 'HAIR_ART' },
+    ],
+    quote: 'CADA CORTE ES UNA DECLARACIÓN.',
+  },
 ];
