@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ClarityInit from "@/components/ClarityInit";
+import MetaPixel from "@/components/MetaPixel";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -38,6 +39,7 @@ export default function RootLayout({
         <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJM2FH42" height="0" width="0" style={{ display: "none", visibility: "hidden" }}></iframe></noscript>
         {/* End Google Tag Manager (noscript) */}
         <ClarityInit />
+        <MetaPixel />
         {children}
       </body>
     </html>
